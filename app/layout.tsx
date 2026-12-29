@@ -13,6 +13,7 @@ const jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrai
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.BETTER_AUTH_URL ?? "http://localhost:3000"),
+  verification: { google: "T7TCpao5ipxfFmob_AsvB72OXiibOJPiMYzdpvM0FWQ" },
   title: { default: "StudioSpace | Book creative studios by the hour", template: "%s | StudioSpace" },
   description: "Find and book photo studios, sound stages, podcast rooms, music suites and art workshops from fellow creators.",
   openGraph: {
